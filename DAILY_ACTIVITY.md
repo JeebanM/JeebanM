@@ -403,3 +403,4 @@
 [2026-11-29 22:43:03 UTC] Automated project activity
 [2026-11-30 03:45:09 UTC] Automated project activity
 [2026-11-30 14:36:38 UTC] Automated project activity
+[2026-12-01] fix: harden input validation and error boundaries
