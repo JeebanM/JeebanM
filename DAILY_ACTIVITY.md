@@ -408,3 +408,4 @@
 [2026-12-01 23:48:53 UTC] Automated project activity
 [2026-12-02] chore: sync environment configs and build pipeline artifacts
 [2026-12-02 18:53:53 UTC] Automated project activity
+[2026-12-03] docs: refine README examples and quick-start instructions
