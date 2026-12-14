@@ -441,3 +441,4 @@
 [2026-12-13] docs: refine README examples and quick-start instructions
 [2026-12-13 08:09:47 UTC] Automated project activity
 [2026-12-13 23:49:28 UTC] Automated project activity
+[2026-12-14] refactor: improve logging output and diagnostics formatting
