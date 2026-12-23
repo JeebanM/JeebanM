@@ -487,3 +487,4 @@
 [2026-12-23 01:29:40 UTC] Automated project activity
 [2026-12-23 07:46:32 UTC] Automated project activity
 [2026-12-23 15:15:34 UTC] Automated project activity
+[2026-12-23] docs: refine README examples and quick-start instructions
